@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Rotalis</title>
+    <item>
+      <title>0.1.3</title>
+      <pubDate>Wed, 09 Dec 2026 01:48:45 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/Ozix-3z/releases/releases/tag/rotalis-v0.1.3</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/Ozix-3z/releases/releases/download/rotalis-v0.1.3/Rotalis-0.1.3.dmg" sparkle:edSignature="DZH0TE1of6aazu2udhbOqv4B+/IFJeJCFSiib1bM2hRW/5F243b2f3M3OxtbbBTts6jN2Gcvzqm9Ib1t5W0nAA==" length="1626279" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
