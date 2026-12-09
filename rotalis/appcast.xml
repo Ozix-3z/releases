@@ -3,6 +3,15 @@
   <channel>
     <title>Rotalis</title>
     <item>
+      <title>0.1.6</title>
+      <pubDate>Wed, 09 Dec 2026 03:32:20 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/Ozix-3z/releases/releases/tag/rotalis-v0.1.6</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/Ozix-3z/releases/releases/download/rotalis-v0.1.6/Rotalis-0.1.6.dmg" sparkle:edSignature="Z/6/lqG6NGiSjpiJWauuyttm5pgwIFR7P54LR0WWu0zL+o7o65P5I5hyJyrSmc0Rjau8fNCR3x24C0c2a7fZCA==" length="1651470" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.1.5</title>
       <pubDate>Wed, 09 Dec 2026 03:23:22 +0000</pubDate>
       <sparkle:version>17</sparkle:version>
